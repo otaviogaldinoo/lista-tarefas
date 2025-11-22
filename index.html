@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lista tarefas</title>
+    <script src="./script.js" defer></script>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <h1>lista de tarefas</h1>
+
+        <div class="input">
+            <input type="text" placeholder="digite a tarefa" class="input-digitar" id="tarefa-digitada">
+            <input type="submit" value="criar" class="enviar-input" id="criar-tarefa">
+        </div>
+        <div class="container-tarefas">
+            <div class="status-tarefas">
+                <p>tarefas criadas: <span id="total-tarefas-criadas">0</span></p>
+                <p>tarefas concluidas: <span id="total-tarefas-concluidas">0</span></p>
+            </div>
+            <div class="div-tarefas">
+                <div class="inicial">
+                    <img src="./images/icone.png" alt="icone-tarefas">
+                    <h2>você não possui tarefas criadas</h2>
+                    <p>crie uma tarefa para começar</p>
+                </div>
+
+                <div class="lista-tarefas">
+                    <div class="tarefa">
+                        <button class="concluir-tarefa" id="concluir-tarefa">
+                            <img src="./images/circle.png" alt="">
+                        </button>
+                        <p></p>
+                        <button class="lixinho">
+                            <img src="./images/lixinho.png" alt="">
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
